@@ -6,3 +6,4 @@ readme.md
 
 This project demonstrates Git operations
 using Visual Studio Code.
+This is on remote repository
